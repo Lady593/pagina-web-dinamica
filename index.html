@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pagina Web - Interactividad</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <h1>Proyecto Web - Interactividad</h1>
+
+    <section id="Interactividad">
+        <h2>Interactividad Básica</h2>
+
+        <!-- 1. BOTÓN -->
+        <div class="tarjeta">
+            <h3>Botón interactivo</h3>
+            <button id="btnSaludo">Haz clic aquí</button>
+            <p id="textoSaludo"></p>
+        </div>
+
+        <!-- 2. INPUT CON EVENTO CHANGE -->
+        <div class="tarjeta">
+            <h3>Campo de texto interactivo</h3>
+            <label for="campoTexto">Escriba su nombre completo:</label>
+            <input type="text" id="campoTexto">
+            <p id="resultadoTexto"></p>
+        </div>
+
+        <!-- 3. LISTA DESPLEGABLE -->
+        <div class="tarjeta">
+            <h3>Lista desplegable</h3>
+            <select id="listaOpciones">
+                <option value="">Seleccione su genero</option>
+                <option value="Masculino">Masculino</option>
+                <option value="Femenino">Femenino</option>
+                <option value="Prefiero no decirlo">Prefiero no decirlo</option>
+            </select>
+
+            <p id="generoSeleccionado"></p>
+        </div>
+    </section>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
